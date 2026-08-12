@@ -1,0 +1,18 @@
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.progress {
+    height: 30px;
+}
